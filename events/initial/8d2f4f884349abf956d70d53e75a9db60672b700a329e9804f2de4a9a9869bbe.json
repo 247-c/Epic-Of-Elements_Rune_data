@@ -1,0 +1,1114 @@
+{
+  "schema": "eoe-rune-events/1",
+  "producer": "rune-wash-recorder/2.0",
+  "repository": "https://github.com/247-c/Epic-Of-Elements_Rune_data",
+  "exportedAt": 1796354431173,
+  "events": [
+    {
+      "eventId": "a1bb6732d3059b0204d57281b74c4bb898be6a33b9d240b01f5062631a8cd274",
+      "kind": "制作",
+      "status": "已确认",
+      "timestamp": 1796288155814,
+      "resources": {
+        "五粉": 1,
+        "雷碎片": 5
+      },
+      "products": [
+        {
+          "family": "主宰",
+          "tier": 5,
+          "element": "雷",
+          "count": 1,
+          "identified": false,
+          "main": [],
+          "subs": [],
+          "experience": {
+            "full": 164000,
+            "remaining": 164000,
+            "spent": 0
+          },
+          "recoveryXp": 1000
+        }
+      ]
+    },
+    {
+      "eventId": "8fe5251e6c54415669acf65fde02334056ad39b371d2b7fae2dd1f0977ded0e0",
+      "kind": "制作",
+      "status": "已确认",
+      "timestamp": 1796288422819,
+      "resources": {
+        "五粉": 1,
+        "雷碎片": 5
+      },
+      "products": [
+        {
+          "family": "主宰",
+          "tier": 5,
+          "element": "雷",
+          "count": 1,
+          "identified": false,
+          "main": [],
+          "subs": [],
+          "experience": {
+            "full": 164000,
+            "remaining": 164000,
+            "spent": 0
+          },
+          "recoveryXp": 1000
+        }
+      ]
+    },
+    {
+      "eventId": "dbdd94d3d73fd6db3dcd936ed6173f842700fdd19d0a37b6048945b63c759125",
+      "kind": "制作",
+      "status": "已确认",
+      "timestamp": 1796303190571,
+      "resources": {
+        "五粉": 1,
+        "雷碎片": 5
+      },
+      "products": [
+        {
+          "family": "夜曲",
+          "tier": 5,
+          "element": "雷",
+          "count": 1,
+          "identified": false,
+          "main": [],
+          "subs": [],
+          "experience": {
+            "full": 164000,
+            "remaining": 164000,
+            "spent": 0
+          },
+          "recoveryXp": 1000
+        }
+      ]
+    },
+    {
+      "eventId": "2b1ac3b0d3b5de2e851576a4d57bd7e6a847e4744613b7fb377c6a1dfdbefa44",
+      "kind": "制作",
+      "status": "已确认",
+      "timestamp": 1796303192361,
+      "resources": {
+        "五粉": 1,
+        "雷碎片": 5
+      },
+      "products": [
+        {
+          "family": "神锋",
+          "tier": 5,
+          "element": "雷",
+          "count": 1,
+          "identified": false,
+          "main": [],
+          "subs": [],
+          "experience": {
+            "full": 164000,
+            "remaining": 164000,
+            "spent": 0
+          },
+          "recoveryXp": 1000
+        }
+      ]
+    },
+    {
+      "eventId": "8f0f1d881c45b0d7a848fde2c538f1b428a539dad4a623217183077a9fc366f7",
+      "kind": "制作",
+      "status": "已确认",
+      "timestamp": 1796303194264,
+      "resources": {
+        "五粉": 1,
+        "雷碎片": 5
+      },
+      "products": [
+        {
+          "family": "主宰",
+          "tier": 5,
+          "element": "雷",
+          "count": 1,
+          "identified": false,
+          "main": [],
+          "subs": [],
+          "experience": {
+            "full": 164000,
+            "remaining": 164000,
+            "spent": 0
+          },
+          "recoveryXp": 1000
+        }
+      ]
+    },
+    {
+      "eventId": "8f58775d31f760bee5471353fedf1a49209ca62562097d065bafef6ffc7f5977",
+      "kind": "制作",
+      "status": "已确认",
+      "timestamp": 1796303194812,
+      "resources": {
+        "五粉": 1,
+        "雷碎片": 5
+      },
+      "products": [
+        {
+          "family": "神锋",
+          "tier": 5,
+          "element": "雷",
+          "count": 1,
+          "identified": false,
+          "main": [],
+          "subs": [],
+          "experience": {
+            "full": 164000,
+            "remaining": 164000,
+            "spent": 0
+          },
+          "recoveryXp": 1000
+        }
+      ]
+    },
+    {
+      "eventId": "a861f4e8dc54f75ef57058134e9179e481b7e8f143693ba1938c9888ba76f0e0",
+      "kind": "制作",
+      "status": "已确认",
+      "timestamp": 1796303195513,
+      "resources": {
+        "五粉": 1,
+        "雷碎片": 5
+      },
+      "products": [
+        {
+          "family": "主宰",
+          "tier": 5,
+          "element": "雷",
+          "count": 1,
+          "identified": false,
+          "main": [],
+          "subs": [],
+          "experience": {
+            "full": 164000,
+            "remaining": 164000,
+            "spent": 0
+          },
+          "recoveryXp": 1000
+        }
+      ]
+    },
+    {
+      "eventId": "0a5524d3ab6a14917fdd6377a764b8affb75b9c60b7b5dc006584ceda65bd48a",
+      "kind": "制作",
+      "status": "已确认",
+      "timestamp": 1796303196262,
+      "resources": {
+        "五粉": 1,
+        "雷碎片": 5
+      },
+      "products": [
+        {
+          "family": "神锋",
+          "tier": 5,
+          "element": "雷",
+          "count": 1,
+          "identified": false,
+          "main": [],
+          "subs": [],
+          "experience": {
+            "full": 164000,
+            "remaining": 164000,
+            "spent": 0
+          },
+          "recoveryXp": 1000
+        }
+      ]
+    },
+    {
+      "eventId": "8e7fb881040ed25b3172804780fc146be5a68740a9d8e7c668281288f413ca1f",
+      "kind": "制作",
+      "status": "已确认",
+      "timestamp": 1796303196911,
+      "resources": {
+        "五粉": 1,
+        "雷碎片": 5
+      },
+      "products": [
+        {
+          "family": "神锋",
+          "tier": 5,
+          "element": "雷",
+          "count": 1,
+          "identified": false,
+          "main": [],
+          "subs": [],
+          "experience": {
+            "full": 164000,
+            "remaining": 164000,
+            "spent": 0
+          },
+          "recoveryXp": 1000
+        }
+      ]
+    },
+    {
+      "eventId": "5669da95cbaf5dff09198fffb8b21012886639b2affd889b83d78b5c52500477",
+      "kind": "制作",
+      "status": "已确认",
+      "timestamp": 1796303197719,
+      "resources": {
+        "五粉": 1,
+        "雷碎片": 5
+      },
+      "products": [
+        {
+          "family": "主宰",
+          "tier": 5,
+          "element": "雷",
+          "count": 1,
+          "identified": false,
+          "main": [],
+          "subs": [],
+          "experience": {
+            "full": 164000,
+            "remaining": 164000,
+            "spent": 0
+          },
+          "recoveryXp": 1000
+        }
+      ]
+    },
+    {
+      "eventId": "32a784e8d5f822982f2f8691db8b88bd591f13a1918fdc6e6b4f4b16996bb6d8",
+      "kind": "制作",
+      "status": "已确认",
+      "timestamp": 1796303198413,
+      "resources": {
+        "五粉": 1,
+        "雷碎片": 5
+      },
+      "products": [
+        {
+          "family": "神锋",
+          "tier": 5,
+          "element": "雷",
+          "count": 1,
+          "identified": false,
+          "main": [],
+          "subs": [],
+          "experience": {
+            "full": 164000,
+            "remaining": 164000,
+            "spent": 0
+          },
+          "recoveryXp": 1000
+        }
+      ]
+    },
+    {
+      "eventId": "7f6141072c54655a14831729b0e9afcee5293f6028ad808a639323d1c82bdc6e",
+      "kind": "制作",
+      "status": "已确认",
+      "timestamp": 1796303199109,
+      "resources": {
+        "五粉": 1,
+        "雷碎片": 5
+      },
+      "products": [
+        {
+          "family": "主宰",
+          "tier": 5,
+          "element": "雷",
+          "count": 1,
+          "identified": false,
+          "main": [],
+          "subs": [],
+          "experience": {
+            "full": 164000,
+            "remaining": 164000,
+            "spent": 0
+          },
+          "recoveryXp": 1000
+        }
+      ]
+    },
+    {
+      "eventId": "fdbf0eee1c61cd1edd3a4252b6a77400796da5e97b6d98b6d2244ace186f9057",
+      "kind": "鉴定",
+      "status": "已确认",
+      "timestamp": 1796303234064,
+      "compassConsumed": {
+        "四阶罗盘": 1
+      },
+      "compassChecked": true,
+      "before": {
+        "family": "主宰",
+        "tier": 5,
+        "element": "雷",
+        "count": 1,
+        "identified": false,
+        "main": [],
+        "subs": [],
+        "experience": {
+          "full": 164000,
+          "remaining": 164000,
+          "spent": 0
+        },
+        "recoveryXp": 1000
+      },
+      "results": [
+        {
+          "family": "主宰",
+          "tier": 5,
+          "element": "雷",
+          "count": 1,
+          "identified": true,
+          "main": [
+            {
+              "element": "雷",
+              "kind": "亲和",
+              "value": 2.4
+            }
+          ],
+          "subs": [
+            {
+              "element": "雷",
+              "kind": "伤害",
+              "value": 70.72
+            },
+            {
+              "element": "光",
+              "kind": "亲和",
+              "value": 1.45
+            },
+            {
+              "element": "风",
+              "kind": "抗性",
+              "value": -2.28
+            }
+          ],
+          "experience": {
+            "full": 164000,
+            "remaining": 164000,
+            "spent": 0
+          },
+          "recoveryXp": 1000
+        }
+      ]
+    },
+    {
+      "eventId": "8327aee78c51d9587b2d2229569703ae00d665af2bfa3e03c93ee1ecdc7f0d2a",
+      "kind": "鉴定",
+      "status": "已确认",
+      "timestamp": 1796303242863,
+      "compassConsumed": {
+        "四阶罗盘": 1
+      },
+      "compassChecked": true,
+      "before": {
+        "family": "主宰",
+        "tier": 5,
+        "element": "雷",
+        "count": 1,
+        "identified": false,
+        "main": [],
+        "subs": [],
+        "experience": {
+          "full": 164000,
+          "remaining": 164000,
+          "spent": 0
+        },
+        "recoveryXp": 1000
+      },
+      "results": [
+        {
+          "family": "主宰",
+          "tier": 5,
+          "element": "雷",
+          "count": 1,
+          "identified": true,
+          "main": [
+            {
+              "element": "雷",
+              "kind": "伤害",
+              "value": 72.0
+            }
+          ],
+          "subs": [
+            {
+              "element": "光",
+              "kind": "抗性",
+              "value": 2.88
+            },
+            {
+              "element": "火",
+              "kind": "穿透",
+              "value": 1.91
+            },
+            {
+              "element": "雷",
+              "kind": "抗性",
+              "value": -1.36
+            }
+          ],
+          "experience": {
+            "full": 164000,
+            "remaining": 164000,
+            "spent": 0
+          },
+          "recoveryXp": 1000
+        }
+      ]
+    },
+    {
+      "eventId": "952e3ad57eea17c7e2a5815e0a6b6cfd140a22f5f9c61e2c1f341d9b601e2136",
+      "kind": "鉴定",
+      "status": "已确认",
+      "timestamp": 1796303244359,
+      "compassConsumed": {
+        "四阶罗盘": 1
+      },
+      "compassChecked": true,
+      "before": {
+        "family": "主宰",
+        "tier": 5,
+        "element": "雷",
+        "count": 1,
+        "identified": false,
+        "main": [],
+        "subs": [],
+        "experience": {
+          "full": 164000,
+          "remaining": 164000,
+          "spent": 0
+        },
+        "recoveryXp": 1000
+      },
+      "results": [
+        {
+          "family": "主宰",
+          "tier": 5,
+          "element": "雷",
+          "count": 1,
+          "identified": true,
+          "main": [
+            {
+              "element": "雷",
+              "kind": "伤害",
+              "value": 72.0
+            }
+          ],
+          "subs": [
+            {
+              "element": "水",
+              "kind": "抗性",
+              "value": 2.59
+            },
+            {
+              "element": "雷",
+              "kind": "伤害",
+              "value": 71.28
+            },
+            {
+              "element": "水",
+              "kind": "伤害",
+              "value": -14.99
+            }
+          ],
+          "experience": {
+            "full": 164000,
+            "remaining": 164000,
+            "spent": 0
+          },
+          "recoveryXp": 1000
+        }
+      ]
+    },
+    {
+      "eventId": "6e842782f94a091f1a3cb423afbe2958c74ca106838e62041ac21359d4a1ca93",
+      "kind": "鉴定",
+      "status": "已确认",
+      "timestamp": 1796303250017,
+      "compassConsumed": {
+        "四阶罗盘": 1
+      },
+      "compassChecked": true,
+      "before": {
+        "family": "主宰",
+        "tier": 5,
+        "element": "雷",
+        "count": 1,
+        "identified": false,
+        "main": [],
+        "subs": [],
+        "experience": {
+          "full": 164000,
+          "remaining": 164000,
+          "spent": 0
+        },
+        "recoveryXp": 1000
+      },
+      "results": [
+        {
+          "family": "主宰",
+          "tier": 5,
+          "element": "雷",
+          "count": 1,
+          "identified": true,
+          "main": [
+            {
+              "element": "雷",
+              "kind": "亲和",
+              "value": 2.4
+            }
+          ],
+          "subs": [
+            {
+              "element": "火",
+              "kind": "亲和",
+              "value": 1.5
+            },
+            {
+              "element": "光",
+              "kind": "抗性",
+              "value": 2.63
+            },
+            {
+              "element": "风",
+              "kind": "抗性",
+              "value": -1.88
+            }
+          ],
+          "experience": {
+            "full": 164000,
+            "remaining": 164000,
+            "spent": 0
+          },
+          "recoveryXp": 1000
+        }
+      ]
+    },
+    {
+      "eventId": "450ebcee95206e837c691efdd788efcef952e1a7f6875e382c9ff83d5a660ede",
+      "kind": "制作",
+      "status": "已确认",
+      "timestamp": 1796352014177,
+      "resources": {
+        "五粉": 1,
+        "雷碎片": 5
+      },
+      "products": [
+        {
+          "family": "神锋",
+          "tier": 5,
+          "element": "雷",
+          "count": 1,
+          "identified": false,
+          "main": [],
+          "subs": [],
+          "experience": {
+            "spent": 0,
+            "full": 164000,
+            "remaining": 164000
+          },
+          "recoveryXp": 1000
+        }
+      ]
+    },
+    {
+      "eventId": "af21a3c64d7557f579ebcc0c9d7784cb46b772e1f120acf53ab808ed12dba095",
+      "kind": "制作",
+      "status": "已确认",
+      "timestamp": 1796352016077,
+      "resources": {
+        "五粉": 1,
+        "雷碎片": 5
+      },
+      "products": [
+        {
+          "family": "主宰",
+          "tier": 5,
+          "element": "雷",
+          "count": 1,
+          "identified": false,
+          "main": [],
+          "subs": [],
+          "experience": {
+            "spent": 0,
+            "full": 164000,
+            "remaining": 164000
+          },
+          "recoveryXp": 1000
+        }
+      ]
+    },
+    {
+      "eventId": "56ae7b49b499632b0f9b4f9e190a912c23c431abb99f5f5778fa90f1fe24a69e",
+      "kind": "鉴定",
+      "status": "已确认",
+      "timestamp": 1796352049075,
+      "compassConsumed": {
+        "四阶罗盘": 1
+      },
+      "compassChecked": true,
+      "before": {
+        "family": "主宰",
+        "tier": 5,
+        "element": "雷",
+        "count": 1,
+        "identified": false,
+        "main": [],
+        "subs": [],
+        "experience": {
+          "spent": 0,
+          "full": 164000,
+          "remaining": 164000
+        },
+        "recoveryXp": 1000
+      },
+      "results": [
+        {
+          "family": "主宰",
+          "tier": 5,
+          "element": "雷",
+          "count": 1,
+          "identified": true,
+          "main": [
+            {
+              "element": "雷",
+              "kind": "穿透",
+              "value": 3.2
+            }
+          ],
+          "subs": [
+            {
+              "element": "水",
+              "kind": "穿透",
+              "value": 2.03
+            },
+            {
+              "element": "火",
+              "kind": "穿透",
+              "value": 1.88
+            },
+            {
+              "element": "风",
+              "kind": "抗性",
+              "value": -1.9
+            }
+          ],
+          "experience": {
+            "spent": 0,
+            "full": 164000,
+            "remaining": 164000
+          },
+          "recoveryXp": 1000
+        }
+      ]
+    },
+    {
+      "eventId": "770e5b47e73a5a1f5c1e377f07c0a6f70ede3f704946ca38ac0862ddd2818ae5",
+      "kind": "鉴定",
+      "status": "已确认",
+      "timestamp": 1796352051769,
+      "compassConsumed": {
+        "四阶罗盘": 1
+      },
+      "compassChecked": true,
+      "before": {
+        "family": "主宰",
+        "tier": 5,
+        "element": "雷",
+        "count": 1,
+        "identified": false,
+        "main": [],
+        "subs": [],
+        "experience": {
+          "spent": 0,
+          "full": 164000,
+          "remaining": 164000
+        },
+        "recoveryXp": 1000
+      },
+      "results": [
+        {
+          "family": "主宰",
+          "tier": 5,
+          "element": "雷",
+          "count": 1,
+          "identified": true,
+          "main": [
+            {
+              "element": "雷",
+              "kind": "亲和",
+              "value": 2.4
+            }
+          ],
+          "subs": [
+            {
+              "element": "水",
+              "kind": "伤害",
+              "value": 73.2
+            },
+            {
+              "element": "风",
+              "kind": "抗性",
+              "value": 2.91
+            },
+            {
+              "element": "水",
+              "kind": "伤害",
+              "value": -16.31
+            }
+          ],
+          "experience": {
+            "spent": 0,
+            "full": 164000,
+            "remaining": 164000
+          },
+          "recoveryXp": 1000
+        }
+      ]
+    },
+    {
+      "eventId": "921f3c08afb3e172e2e45d9bcbc76004f9bb4eec6df589f674a99a72f3d0ee8f",
+      "kind": "鉴定",
+      "status": "已确认",
+      "timestamp": 1796352053370,
+      "compassConsumed": {
+        "四阶罗盘": 1
+      },
+      "compassChecked": true,
+      "before": {
+        "family": "主宰",
+        "tier": 5,
+        "element": "雷",
+        "count": 1,
+        "identified": false,
+        "main": [],
+        "subs": [],
+        "experience": {
+          "spent": 0,
+          "full": 164000,
+          "remaining": 164000
+        },
+        "recoveryXp": 1000
+      },
+      "results": [
+        {
+          "family": "主宰",
+          "tier": 5,
+          "element": "雷",
+          "count": 1,
+          "identified": true,
+          "main": [
+            {
+              "element": "雷",
+              "kind": "伤害",
+              "value": 72.0
+            }
+          ],
+          "subs": [
+            {
+              "element": "光",
+              "kind": "亲和",
+              "value": 1.49
+            },
+            {
+              "element": "风",
+              "kind": "亲和",
+              "value": -0.43
+            },
+            {
+              "element": "风",
+              "kind": "亲和",
+              "value": -0.23
+            }
+          ],
+          "experience": {
+            "spent": 0,
+            "full": 164000,
+            "remaining": 164000
+          },
+          "recoveryXp": 1000
+        }
+      ]
+    },
+    {
+      "eventId": "4e37ab47ac9139298f319ba630ac94a5828ea117489570c4c5236a07b93d55b1",
+      "kind": "融合",
+      "status": "已确认",
+      "timestamp": 1796352099823,
+      "choice": "保留旧",
+      "base": {
+        "family": "主宰",
+        "tier": 5,
+        "element": "光",
+        "count": 1,
+        "identified": true,
+        "main": [
+          {
+            "element": "光",
+            "kind": "亲和",
+            "value": 7.2
+          }
+        ],
+        "subs": [
+          {
+            "element": "风",
+            "kind": "抗性",
+            "value": -1.74
+          },
+          {
+            "element": "火",
+            "kind": "亲和",
+            "value": -0.47
+          },
+          {
+            "element": "光",
+            "kind": "亲和",
+            "value": 1.65
+          }
+        ],
+        "recoveryXp": 123000
+      },
+      "donor": {
+        "family": "主宰",
+        "tier": 5,
+        "element": "雷",
+        "count": 1,
+        "identified": true,
+        "main": [
+          {
+            "element": "雷",
+            "kind": "伤害",
+            "value": 72.0
+          }
+        ],
+        "subs": [
+          {
+            "element": "光",
+            "kind": "亲和",
+            "value": 1.49
+          },
+          {
+            "element": "风",
+            "kind": "亲和",
+            "value": -0.43
+          },
+          {
+            "element": "风",
+            "kind": "亲和",
+            "value": -0.23
+          }
+        ],
+        "experience": {
+          "spent": 0,
+          "full": 164000,
+          "remaining": 164000
+        },
+        "recoveryXp": 1000
+      },
+      "old": {
+        "family": "主宰",
+        "tier": 5,
+        "element": "光",
+        "count": 1,
+        "identified": true,
+        "main": [
+          {
+            "element": "光",
+            "kind": "亲和",
+            "value": 7.2
+          }
+        ],
+        "subs": [
+          {
+            "element": "风",
+            "kind": "抗性",
+            "value": -1.74
+          },
+          {
+            "element": "火",
+            "kind": "亲和",
+            "value": -0.47
+          },
+          {
+            "element": "光",
+            "kind": "亲和",
+            "value": 1.65
+          }
+        ],
+        "recoveryXp": 123000
+      },
+      "new": {
+        "family": "主宰",
+        "tier": 5,
+        "element": "光",
+        "count": 1,
+        "identified": true,
+        "main": [
+          {
+            "element": "光",
+            "kind": "亲和",
+            "value": 7.2
+          }
+        ],
+        "subs": [
+          {
+            "element": "风",
+            "kind": "亲和",
+            "value": -0.43
+          },
+          {
+            "element": "光",
+            "kind": "亲和",
+            "value": 1.49
+          },
+          {
+            "element": "火",
+            "kind": "亲和",
+            "value": -0.47
+          }
+        ],
+        "recoveryXp": 123000
+      }
+    },
+    {
+      "eventId": "9ccfa34b657d12a871f405813b0b57cd153055b2fcfd365affc9219446b3b06a",
+      "kind": "融合",
+      "status": "已确认",
+      "timestamp": 1796352105371,
+      "choice": "保留旧",
+      "base": {
+        "family": "主宰",
+        "tier": 5,
+        "element": "光",
+        "count": 1,
+        "identified": true,
+        "main": [
+          {
+            "element": "光",
+            "kind": "亲和",
+            "value": 7.2
+          }
+        ],
+        "subs": [
+          {
+            "element": "风",
+            "kind": "抗性",
+            "value": -1.74
+          },
+          {
+            "element": "火",
+            "kind": "亲和",
+            "value": -0.47
+          },
+          {
+            "element": "光",
+            "kind": "亲和",
+            "value": 1.65
+          }
+        ],
+        "recoveryXp": 123000
+      },
+      "donor": {
+        "family": "主宰",
+        "tier": 5,
+        "element": "雷",
+        "count": 1,
+        "identified": true,
+        "main": [
+          {
+            "element": "雷",
+            "kind": "亲和",
+            "value": 2.4
+          }
+        ],
+        "subs": [
+          {
+            "element": "雷",
+            "kind": "伤害",
+            "value": 70.72
+          },
+          {
+            "element": "光",
+            "kind": "亲和",
+            "value": 1.45
+          },
+          {
+            "element": "风",
+            "kind": "抗性",
+            "value": -2.28
+          }
+        ],
+        "experience": {
+          "spent": 0,
+          "full": 164000,
+          "remaining": 164000
+        },
+        "recoveryXp": 1000
+      },
+      "old": {
+        "family": "主宰",
+        "tier": 5,
+        "element": "光",
+        "count": 1,
+        "identified": true,
+        "main": [
+          {
+            "element": "光",
+            "kind": "亲和",
+            "value": 7.2
+          }
+        ],
+        "subs": [
+          {
+            "element": "风",
+            "kind": "抗性",
+            "value": -1.74
+          },
+          {
+            "element": "火",
+            "kind": "亲和",
+            "value": -0.47
+          },
+          {
+            "element": "光",
+            "kind": "亲和",
+            "value": 1.65
+          }
+        ],
+        "recoveryXp": 123000
+      },
+      "new": {
+        "family": "主宰",
+        "tier": 5,
+        "element": "光",
+        "count": 1,
+        "identified": true,
+        "main": [
+          {
+            "element": "光",
+            "kind": "亲和",
+            "value": 7.2
+          }
+        ],
+        "subs": [
+          {
+            "element": "风",
+            "kind": "抗性",
+            "value": -2.28
+          },
+          {
+            "element": "雷",
+            "kind": "伤害",
+            "value": 70.72
+          },
+          {
+            "element": "火",
+            "kind": "亲和",
+            "value": -0.47
+          }
+        ],
+        "recoveryXp": 123000
+      }
+    }
+  ]
+}
