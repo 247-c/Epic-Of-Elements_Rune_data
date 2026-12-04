@@ -1,0 +1,28 @@
+{
+  "schema": "eoe-rune-commodities/1",
+  "chatSampleUse": "aliases-and-units-only",
+  "currencies": {
+    "R": {"name": "人民币", "symbol": "R"},
+    "helle": {"name": "赫勒", "scaleWan": 10000}
+  },
+  "units": {
+    "each": {"label": "个", "count": 1},
+    "stack64": {"label": "组", "count": 64},
+    "batch": {"label": "打包", "requiresExplicitQuantity": true},
+    "inventoryPage": {"label": "页", "requiresExplicitSlotsAndStackSize": true},
+    "xpPerR": {"label": "符文经验/R", "requiresExplicitQuote": true}
+  },
+  "items": [
+    {"id": "dust4", "name": "四粉", "aliases": ["四阶粉", "四阶粉尘", "4粉", "碎星粉尘[Ⅳ]"], "commonCashUnit": "stack64", "spinnerStepR": 0.1},
+    {"id": "dust5", "name": "五粉", "aliases": ["五阶粉尘", "5粉", "碎星粉尘[Ⅴ]"], "commonCashUnit": "each", "spinnerStepR": 0.01},
+    {"id": "rune4", "families": ["主宰", "神锋", "夜曲"], "tier": 4, "elements": ["雷", "风", "水", "光", "火"], "cashUnits": ["each", "stack64"]},
+    {"id": "rune5", "families": ["主宰", "神锋", "夜曲"], "tier": 5, "elements": ["雷", "风", "水", "光", "火"], "cashUnits": ["each", "stack64"]},
+    {"id": "shard", "name": "符文碎片", "elements": ["雷", "风", "水", "光", "火"], "cashUnitRequiresExplicitConfirmation": true, "marketApiSeparatesElements": false},
+    {"id": "crystal5", "name": "五阶粉晶", "commonCashUnit": "each"},
+    {"id": "slag5", "name": "五阶熔渣", "aliases": ["五阶融渣", "符文熔渣[Ⅴ]"], "commonCashUnit": "each"},
+    {"id": "rune-xp", "name": "符文经验", "cashUnits": ["xpPerR"]}
+  ],
+  "aliases": {"神峰": "神锋", "雷电": "雷", "电": "雷"},
+  "quoteDirections": {"收": "bid", "回收": "bid", "出": "ask"},
+  "safeguards": ["Do not infer prices from samples", "Do not infer an unspecified unit", "Do not use lot prices as unit prices", "Do not use stock counts in parentheses as pack size", "Do not mix bid and ask", "Do not map aggregate shard minimum to a specific element"]
+}
