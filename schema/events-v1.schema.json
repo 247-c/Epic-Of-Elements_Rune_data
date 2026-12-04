@@ -2,45 +2,234 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "元素之诗符文操作数据 v1",
   "type": "object",
-  "required": ["schema", "producer", "exportedAt", "events"],
+  "required": [
+    "schema",
+    "producer",
+    "exportedAt",
+    "events"
+  ],
   "additionalProperties": false,
   "properties": {
-    "schema": {"const": "eoe-rune-events/1"},
-    "producer": {"type": "string"},
-    "repository": {"const": "https://github.com/247-c/Epic-Of-Elements_Rune_data"},
-    "exportedAt": {"type": "integer", "minimum": 0},
-    "events": {"type": "array", "items": {"$ref": "#/$defs/event"}}
+    "schema": {
+      "const": "eoe-rune-events/1"
+    },
+    "producer": {
+      "type": "string"
+    },
+    "repository": {
+      "const": "https://github.com/247-c/Epic-Of-Elements_Rune_data"
+    },
+    "exportedAt": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/event"
+      }
+    }
   },
   "$defs": {
     "attribute": {
-      "type": "object", "additionalProperties": false,
-      "required": ["element", "kind", "value"],
-      "properties": {"element": {"enum": ["雷", "风", "水", "光", "火"]}, "kind": {"enum": ["亲和", "穿透", "伤害", "抗性"]}, "value": {"type": "number"}}
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "element",
+        "kind",
+        "value"
+      ],
+      "properties": {
+        "element": {
+          "enum": [
+            "雷",
+            "风",
+            "水",
+            "光",
+            "火"
+          ]
+        },
+        "kind": {
+          "enum": [
+            "亲和",
+            "穿透",
+            "伤害",
+            "抗性"
+          ]
+        },
+        "value": {
+          "type": "number"
+        }
+      }
     },
     "rune": {
-      "type": "object", "additionalProperties": false,
+      "type": "object",
+      "additionalProperties": false,
       "properties": {
-        "family": {"enum": ["主宰", "神锋", "夜曲"]}, "tier": {"enum": [4, 5]},
-        "element": {"type": ["string", "null"], "enum": ["雷", "风", "水", "光", "火", "", null]},
-        "count": {"type": "integer", "minimum": 1}, "identified": {"type": "boolean"},
-        "main": {"type": "array", "items": {"$ref": "#/$defs/attribute"}},
-        "subs": {"type": "array", "items": {"$ref": "#/$defs/attribute"}},
-        "experience": {"type": "object", "additionalProperties": false, "properties": {"spent": {"type": "integer", "minimum": 0}, "full": {"type": "integer", "minimum": 1}, "remaining": {"type": "integer", "minimum": 0}}},
-        "recoveryXp": {"type": "integer", "minimum": 0}
+        "family": {
+          "enum": [
+            "主宰",
+            "神锋",
+            "夜曲"
+          ]
+        },
+        "tier": {
+          "enum": [
+            4,
+            5
+          ]
+        },
+        "element": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "雷",
+            "风",
+            "水",
+            "光",
+            "火",
+            "",
+            null
+          ]
+        },
+        "count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "identified": {
+          "type": "boolean"
+        },
+        "main": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/attribute"
+          }
+        },
+        "subs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/attribute"
+          }
+        },
+        "experience": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "spent": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "full": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "remaining": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "recoveryXp": {
+          "type": "integer",
+          "minimum": 0
+        }
       }
     },
     "event": {
-      "type": "object", "additionalProperties": false,
-      "required": ["eventId", "kind", "status", "timestamp"],
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "eventId",
+        "kind",
+        "status",
+        "timestamp"
+      ],
       "properties": {
-        "eventId": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
-        "kind": {"enum": ["制作", "鉴定", "融合"]}, "status": {"enum": ["已确认", "待核对", "仅观察", "尚未确认"]},
-        "timestamp": {"type": "integer", "minimum": 0},
-        "resources": {"type": "object", "additionalProperties": {"type": "number", "minimum": 0}},
-        "compassConsumed": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 0}},
-        "compassChecked": {"type": "boolean"}, "choice": {"enum": ["尚未确认", "保留旧", "保留新", "新旧相同"]},
-        "products": {"type": "array", "items": {"$ref": "#/$defs/rune"}}, "results": {"type": "array", "items": {"$ref": "#/$defs/rune"}},
-        "before": {"$ref": "#/$defs/rune"}, "base": {"$ref": "#/$defs/rune"}, "donor": {"$ref": "#/$defs/rune"}, "old": {"$ref": "#/$defs/rune"}, "new": {"$ref": "#/$defs/rune"}
+        "eventId": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "kind": {
+          "enum": [
+            "制作",
+            "鉴定",
+            "融合"
+          ]
+        },
+        "status": {
+          "enum": [
+            "已确认",
+            "待核对",
+            "仅观察",
+            "尚未确认"
+          ]
+        },
+        "timestamp": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "resources": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "number",
+            "minimum": 0
+          }
+        },
+        "compassConsumed": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "compassChecked": {
+          "type": "boolean"
+        },
+        "choice": {
+          "enum": [
+            "尚未确认",
+            "保留旧",
+            "保留新",
+            "新旧相同"
+          ]
+        },
+        "products": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/rune"
+          }
+        },
+        "results": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/rune"
+          }
+        },
+        "before": {
+          "$ref": "#/$defs/rune"
+        },
+        "base": {
+          "$ref": "#/$defs/rune"
+        },
+        "donor": {
+          "$ref": "#/$defs/rune"
+        },
+        "old": {
+          "$ref": "#/$defs/rune"
+        },
+        "new": {
+          "$ref": "#/$defs/rune"
+        },
+        "thirdDustUsed": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "experienceProduced": {
+          "type": "integer",
+          "minimum": 1
+        }
       }
     }
   }
